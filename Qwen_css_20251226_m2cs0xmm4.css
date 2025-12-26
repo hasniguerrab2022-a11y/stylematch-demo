@@ -1,0 +1,50 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f6f7;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #e74c3c;
+}
+
+input[type="file"] {
+  display: block;
+  margin: 20px auto;
+  padding: 10px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+  width: 100%;
+  cursor: pointer;
+}
+
+.outfit-card {
+  background: #fdf6f7;
+  border-left: 4px solid #e74c3c;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.outfit-card h4 {
+  margin: 0 0 6px;
+  color: #c0392b;
+}
+
+.outfit-item {
+  margin: 4px 0;
+}

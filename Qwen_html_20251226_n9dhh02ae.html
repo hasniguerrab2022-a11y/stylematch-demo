@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StyleMatch - اكتشف إطلالتك المثالية</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- تضمين Color Thief لتحليل الألوان -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>✨ StyleMatch</h1>
+    <p>ارفع صورة لسروال أو أي قطعة ملابس، وسنجد لك الإطلالة المثالية!</p>
+
+    <input type="file" id="imageUpload" accept="image/*" />
+    <div id="preview" style="display:none;">
+      <h3>الصورة المرفوعة:</h3>
+      <img id="uploadedImage" style="max-width: 100%; max-height: 200px; border: 1px solid #ddd;" />
+    </div>
+
+    <div id="result" style="display:none; margin-top: 20px;">
+      <h3>🎨 اللون المُكتشف: <span id="colorName"></span> (<span id="hexCode"></span>)</h3>
+      <h3>✅ اقتراحات الإطلالات:</h3>
+      <div id="outfitsList"></div>
+    </div>
+
+    <div id="loading" style="display:none; color: #666;">جاري تحليل اللون...</div>
+    <div id="error" style="display:none; color: red;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
